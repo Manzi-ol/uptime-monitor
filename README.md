@@ -66,3 +66,12 @@ reporting.
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 2: Real Projects.
+
+## Install
+
+```bash
+pip install manzi-uptime-monitor
+uptime-monitor --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).
